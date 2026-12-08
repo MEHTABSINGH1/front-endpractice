@@ -26,3 +26,7 @@ Open http://localhost:3000. Use `npm run build` + `npm start` (not `npm run dev`
 The tasks and marks are in the **File Upload** section of your test. Read all five before you change anything: some "before" screenshots cannot be taken afterwards.
 
 Submit screenshots or a PDF in the test platform. Do not open a pull request.
+
+## No AI tools
+
+Using GitHub Copilot, ChatGPT or any other AI tool during the test is malpractice. Open **this folder** in VS Code: its settings turn Copilot off. Do not turn it back on.
