@@ -1,5 +1,6 @@
 {
   "chat.disableAIFeatures": true,
   "github.copilot.enable": { "*": false },
-  "editor.inlineSuggest.enabled": false
+  "editor.inlineSuggest.enabled": false,
+  "files.exclude": { "**/.vscode": true }
 }
